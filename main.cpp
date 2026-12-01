@@ -44,7 +44,7 @@ int main() {
        // Bagian yang ditambahkan
        all = total[0] + total[1] + total[2] + total[3] + total[4];
        cout<< "═════════ DETAIL PESANAN ═════════"<<endl;
-       cout<< "Total Keseluruhan: ";
+       cout<< "Total Keseluruhan: Rp ";
        cout<< all<<endl;
        cout<< "══════════════════════════════════"<<endl;
 
