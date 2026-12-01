@@ -9,7 +9,7 @@ int main() {
     string menu[5]={"soto","rawon","pecel","es teh","kopi"};
     string ulang;
     int harga[5]={15000,20000,10000,3000,5000};
-    int t;
+    int i;
     int porsi[5];
     int total[5];
     int all;
@@ -28,7 +28,7 @@ int main() {
          cout<< menu[4]<<endl<<endl<<endl;
      
         do {
-            for (i = 0; i < 5; i++) {
+            for (i = 0; i <5; i++) {
        cout<< "◼◻◼◻◼◻◼◻◼◻◼◻◼◻◼◻◼◻◼◻◼"<<endl;
        cout<< "Menu ";
        cout<< menu[i]<<endl;
