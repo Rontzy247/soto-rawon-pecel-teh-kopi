@@ -39,7 +39,7 @@ int main() {
        total[i]=harga[i]*porsi[i];
        cout<< "Totalnya: ";
        cout<< total[i]<<endl;
-        
+            }
      
        // Bagian yang ditambahkan
        all = total[0] + total[1] + total[2] + total[3] + total[4];
@@ -50,7 +50,7 @@ int main() {
 
        cout<< "Apakah Anda Mau Pesan Lagi Tekan y/Y: ";
        cin>> ulang;
-            }
+            
         }
                while(ulang=="y" || ulang=="Y" );
     
