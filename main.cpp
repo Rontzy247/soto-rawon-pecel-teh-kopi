@@ -12,7 +12,7 @@ int main() {
     int i;
     int porsi[5];
     int total[5];
-    int all;
+    int all,diskon,totalBayar;
 
          cout<< "═════════ MENU MAKANAN ═════════"<<endl;
          cout<< "1 ";
@@ -47,9 +47,21 @@ int main() {
             }
 
        all = total[0] + total[1] + total[2] + total[3] + total[4];
+        // diskon pembelian diatas 100k
+        if (all > 100000) {
+            diskon = all * 0.01; // Diskon 1%
+        } else {
+            diskon = 0;
+        }
+        totalBayar = all - diskon;
+        
        cout<< "═════════ DETAIL PESANAN ═════════"<<endl;
        cout<< "Total Keseluruhan: Rp ";
        cout<< all<<endl;
+       cout<< "Diskon (1%): Rp ";
+       cout<< diskon<<endl;
+       cout<< "Total Pembayaran: Rp ";
+       cout<< totalBayar<<endl;
        cout<< "══════════════════════════════════"<<endl;
 
        cout<< "Apakah Anda Mau Pesan Lagi Tekan y/Y: ";
