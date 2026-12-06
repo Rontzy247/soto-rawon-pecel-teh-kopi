@@ -40,7 +40,11 @@ int main() {
        cout<< "Totalnya: ";
        cout<< total[i]<<endl;
             }
-     
+            // agar pengguna tidak menginput bilangan negatif
+     while (porsi[i] < 0) {
+                cout << "Porsi tidak boleh negatif! Masukkan Porsi lagi: ";
+                cin >> porsi[i];
+            }
        all = total[0] + total[1] + total[2] + total[3] + total[4];
        cout<< "═════════ DETAIL PESANAN ═════════"<<endl;
        cout<< "Total Keseluruhan: Rp ";
