@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <windows.h> // 1. Tambahkan header windows
 using namespace std;
 int main() {
     
@@ -9,7 +10,7 @@ int main() {
     int i;
     int porsi[5]={0,0,0,0,0};
     int total[5]={0,0,0,0,0};
-    int all,diskon,totalBayar;
+    int all, diskon, totalBayar;
 
          cout<< "═════════ MENU MAKANAN ═════════"<<endl;
          cout<< "1 ";
