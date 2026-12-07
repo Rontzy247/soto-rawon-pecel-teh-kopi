@@ -3,6 +3,8 @@
 #include <windows.h> // 1. Tambahkan header windows
 using namespace std;
 int main() {
+    // 2. Set terminal agar membaca output UTF-8
+    SetConsoleOutputCP(CP_UTF8);
     
     string menu[5]={"soto","rawon","pecel","es teh","kopi"};
     string ulang, pilih;
