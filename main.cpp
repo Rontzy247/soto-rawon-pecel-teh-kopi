@@ -64,7 +64,7 @@ int main() {
        cout<< "Totalnya: ";
        cout<< total[i]<<endl;
 
-       cout<< "Apakah Anda Mau Pesan Lagi Tekan y/Y atau tekan n untuk mengakhiri: ";
+       cout<< "Apakah Anda Mau Pesan Lagi Tekan y/Y Atau Tekan n Untuk Mengakhiri: ";
        cin>> ulang;
 
     } while(ulang=="y" || ulang=="Y" );
